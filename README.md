@@ -14,14 +14,6 @@ npm run dev              # front em http://localhost:5173, API em :3001
 npm test                 # testes da API e da validação
 ```
 
-## Publicar na Vercel (grátis)
-
-1. Suba o projeto para um repositório no GitHub.
-2. Na Vercel: **Add New → Project**, importe o repositório. O preset Vite é detectado sozinho (build `npm run build`, saída `dist`). A pasta `api/` vira funções serverless automaticamente.
-3. Banco: no projeto da Vercel, aba **Storage → Neon (Postgres)** e conecte um banco gratuito. Isso cria a variável `DATABASE_URL`. As tabelas e os pontos iniciais são criados no primeiro acesso.
-4. (Opcional) O botão "Avaliar o site" já aponta para o formulário do projeto (`https://forms.gle/su6FXzeZjyVBPUHTA`). Para trocar o link sem editar o código, defina `VITE_FORMS_URL` em **Settings → Environment Variables**.
-5. Faça um novo deploy (**Deployments → Redeploy**) para aplicar as variáveis.
-
 ## Como funciona
 
 | Rota | O que faz |
