@@ -3,12 +3,17 @@ import { provide } from 'vue';
 import { usePontos } from './composables/usePontos.js';
 import TemaToggle from './components/TemaToggle.vue';
 import HeroSection from './components/HeroSection.vue';
+import SecaoPontos from './components/SecaoPontos.vue';
 
 // Os pontos são carregados uma única vez e compartilhados (hero mostra os números, a seção mostra a lista).
 provide('pontos', usePontos());
 </script>
 
 <template>
+  <a class="skip-link" href="#pontos">Ir para os pontos de coleta</a>
   <TemaToggle />
   <HeroSection />
+  <main>
+    <SecaoPontos />
+  </main>
 </template>
